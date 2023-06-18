@@ -1,4 +1,4 @@
-## [June 12 - June 18]
+## [June 5 - June 18]
 ### Meeting Notes
 
 ### To Do lists
