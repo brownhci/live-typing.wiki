@@ -78,14 +78,14 @@ To-read:
 ***
 
 
-## June 18 - June 30
+## [ June 18 - June 30 ]
 
 ### Meeting Notes
 
-- [X]  look up some chat repositories on GitHub and try to see how you can integrate the live-typing package in their code ** need to cont. 
-- [ ]  Read selected to-read from previous research 
-- [ ]  Walter self-selective presentation
-- [ ]  Do the 50 ideas
+- [X]  look up some chat repositories on GitHub and try to see how you can integrate the live-typing package in their code ** In prog 
+- [x]  Read selected to-read from previous research 
+- [x]  Walter self-selective presentation
+- [x]  Do the 50 ideas ** In prog
 - [x]  Move all documentation into wiki
 
 ### Task Updates
@@ -97,4 +97,53 @@ Found this repo: https://github.com/kingofthestack/react-chat-window/tree/master
 
 *** 
 
+"Hyperpersonal dimensions of technology, language, and cognition"
 
+> “As receivers, CMC users idealize partners based on the circumstances or message elements that suggest minimal similarity or desirability. As senders, CMC users selectively self-present, revealing attitudes and aspects of the self in a controlled and socially desirable fashion.” 
+
+> “empirical tests have shown how CMC leads to more extreme impressions than FtF (Hancock & Dunham, 2001) and more positive relations over time compared to FtF” 
+
+> “There is much less ‘‘leakage’’ in CMC since there is no unwanted nonverbal indication of undesirable affect or attitude” 
+
+> “Editing behavior was also coded, using the following four definitions: (1) forward deletions; (2) destructive backspaces; (3) insertions (putting in spaces, letters, or punctuation where there previously had been none); and (4) replacements, such as changing capitalization to lower case, or changing words or letters. Three coders sampled 10 per cent of the tapes in common, with inter-rater reliabilities achieving Scott’s pi = .63, which was acceptable under these conditions.2” 
+
+- Surprising that CMC leads to more positive reactions over time
+    
+- I think these observations may vary greatly by age group and ‘texting culture’
+    
+- I’m interested in if the authors validated their definition of a ‘high reward sources’ / had a metric that tracked this. \*\* They had pre-testing that showed their strongest preference was an opposite sex student. (maybe its a comfort thing)
+    
+- Tracked editing behavior through tracking forward deletions, destruction backspaces, insertions, and replacements
+    
+- More personal language with desirable targets
+    
+- Mirrored language to accommodate who they were speaking to
+    
+- More editing more mindfulness
+
+*** 
+
+"Modeling Self-Disclosure in Social Networking Sites"
+
+> We showed that women self-disclose more than men, and people who more strongly desire to manage the impressions they make on others self-disclose less. We then demonstrated that social network size was negatively associated with selfdisclosure, while network density and average tie strength had positive correlations with self-disclosure. Most of the results are consistent with those found or suggested by prior literature, which validate the effectiveness of the machine learning model we proposed.” 
+
+> “As a sensitivity test, we replicated the analyses reported here on de-identified, aggregated posts from Facebook users in Australia and Singapore and discovered similar results.” 
+
+- This study primarily focuses on text communication, but in SNs they often are heavily image focused -I wonder if the influence of images as a communication medium would change some of these observed patterns
+    
+- Used humans to manually name model-produced directory
+    
+- H4 is “Average tie strength will be positively correlated with self-disclosure” ([pdf](zotero://open-pdf/library/items/EU8PAG3J?page=8)) , does that flip beyond a certain point toward anonymity?
+***
+
+"How website socialness leads to website use"
+
+> “The Technology Acceptance Model (TAM; Davis, 1989), as a by-product of the Theory of Reasoned Action (TRA) (Fishbein & Ajzen, 1975), has been a prominent starting point in the IS literature for examining the formation of attitude and behavioral intentions toward IT systems. Perceived usefulness (PU), perceived ease of use (PEOU) and enjoyment (Davis, 1989) determine attitudes, which in turn influence behavioral intentions to use an IT system.”
+
+> “An individual motivated to visit a website for what is primarily a utilitarian product (e.g., home improvement products or supplies) may respond differently to social cues compared to another who visits a website for a hedonic product” 
+
+- I feel like the use of superimposed videos may have too strong unwanted implications for ux, in turn modifying the “sociability” of the site. Why not modify the copy instead?
+    
+- How much of these findings are due to the stage of technology maturity at the time?
+    
+- I think retail live chat/chatbots may be an extension of their interactive guides
