@@ -85,7 +85,7 @@ To-read:
 - [X]  look up some chat repositories on GitHub and try to see how you can integrate the live-typing package in their code ** In prog 
 - [x]  Read selected to-read from previous research 
 - [x]  Walter self-selective presentation
-- [x]  Do the 50 ideas ** In prog
+- [x]  Do the 50 ideas ** In prog link here: https://docs.google.com/document/d/1ZdQ8FYtDrBPFnbjiWvCx6EXXQ0wj9d5QaMl0Hf6aVgs/edit?usp=sharing
 - [x]  Move all documentation into wiki
 
 ### Task Updates
