@@ -76,3 +76,14 @@ To-read:
 
 * Richard L Daft and Robert H Lengel. 1986. Organizational information requirements, media richness and structural design. Management science 32, 5 (1986), 554–571
 ***
+
+
+## June 18 - June 30
+
+### Meeting Notes
+
+- [ ]  look up some chat repositories on GitHub and try to see how you can integrate the live-typing package in their code
+- [ ]  Read selected to-read from previous research 
+- [ ]  Walter self-selective presentation
+- [ ]  Do the 50 ideas
+- [ ]  Move all documentation into wiki
