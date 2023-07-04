@@ -8,9 +8,8 @@
 
 ### Task Updates
 * Lit review: 
-*Effects of Self-Consciousness and Social Anxiety on Self-Disclosure Among Unacquainted Individuals
-*
-*"I Hear You, I Feel You"
-*“Together but not together”
-*Enhancing user experience with the conversational agent for movie recommendation
+* Effects of Self-Consciousness and Social Anxiety on Self-Disclosure Among Unacquainted Individuals
+* "I Hear You, I Feel You"
+* “Together but not together”
+* Enhancing user experience with the conversational agent for movie recommendation
 
