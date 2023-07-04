@@ -80,7 +80,7 @@ To-read:
 
 ## [ June 18 - June 30 ]
 
-### Meeting Notes
+### Action Items
 
 - [X]  look up some chat repositories on GitHub and try to see how you can integrate the live-typing package in their code ** In prog 
 - [x]  Read selected to-read from previous research 
@@ -91,7 +91,7 @@ To-read:
 ### Task Updates
 ***
 
-#### Chat Repositories 
+Chat Repositories 
 
 Found this repo: https://github.com/kingofthestack/react-chat-window/tree/master/demo, which is a straightforward react-based chat app. I downloaded the demo and then tried to integrate the live-typing features into it by importing live-typing lib into the node_modules folder. Then I used the function in the launch components, putting the response element in the DOM. I then encountered a "reserved keyword error" which indicated I was running into issues parsing the typescript in live typing. I tried several different solutions, primarily centering on adding/modifing the config/eslint files. I think it may also be due to the directory structure, so I will also have to look more deeply into that. At this point, it had been around 2 hours so I decided to wait until I could touch base with someone more familiar with the structure.  I have yet to fix the error, but it is on my to-do for next week. 
 
