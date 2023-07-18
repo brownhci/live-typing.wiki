@@ -78,7 +78,7 @@ Moderator Chatbot for Deliberative Discussion: Effects of Discussion Structure a
 * Logic structure for how their chatbot operated 
 * Tracked several different sources: behavioral data from the chat log or user response, quantitative data from the surveys, and qualitative data from open-ended surveys and analyzed for (1) consensus reaching, (2) opinion expression, (3) discussion quality, and (4) perceived satisfaction (task cohesion, communication effectiveness, communication fairness, communication efficiency)
 
-
+[WIP -still need to add in some more notes]
 
 ## [June 5 - June 18]
 ### Meeting Notes
