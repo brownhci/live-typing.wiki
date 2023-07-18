@@ -1,3 +1,85 @@
+## [June 18th - June 5]
+
+### To Do 
+* Start to ideate on how lines of questioning can be approached on the basis of a system
+* Continue to do research with a focus on observing the methodology 
+* Try to identify the different programs you would need to use? 
+
+### Task Updates:
+
+#### Study Structure ideation: 
+
+* Do self-disclosure patterns change across different conversation sizes and formats (small groups, teams, forums)?  *
+* Is there a long-term divergence in the way people treat CA, does that then inform the way they perceive and interact with humans? * 
+* How does computer-mediated self-presentation work across groups of varying self-consciousness?
+* What makes online communication rewarding for participants? 
+* Tone indicators *
+* How accurate is semantic analysis on small texts? 
+* How do you measure self-disclosure and self-presentation in images? (think B-Real vs Instagram) 
+* Effects of Implicit versus explicit cues?
+* How do people learn new nonverbal cues?
+
+
+
+##### Chatbot Facilitator @ different group sizes?
+* Groups of: 1, 2, 5<, 10+  (can they carry over between conversations?)
+Chatbot roles:
+* Human reminders ie "responding to text late my worry -person-"
+* Lead conversations
+* Perform engagement
+Possible tasks:
+* Discuss a recent problem
+* Discuss an ethical dilemma
+* Just get to know each other*
+Potential Metrics
+* Perception of a conversational partner 
+* Level of self-disclosure 
+* Amount of texts
+* Outspokeness/even participation
+* Assertive/proactiveness
+* Anxiety? 
+
+Tone indicator system 
+
+* Social media analysis 
+* Manual vs Automatic 
+* One-on-one vs group
+* In the moment vs reflection 
+* Notification feature? 
+
+Metrics
+* Perception of a conversational partner
+* Perception of self-disclosure
+* Actual comparative sensitive disclosure 
+
+Questions
+* What if tone tags were applied on the other end?
+* Do you use it for everyone?
+* Would they interfere with the natural flow of conversation? 
+* Does the practice of having to tone tag messages affect the way conversations are had? 
+* Hover feature?
+***
+
+#### Lit Review: 
+Moderator Chatbot for Deliberative Discussion: Effects of Discussion Structure and Discussant Facilitation*** this was super helpful 
+
+- I’m unsure how this would be received outside a study?
+    
+- ““The effectiveness of dyadic chatbots has mainly been assessed by manipulating message-level variables such as conversational style [42], empathic responses [33], typeface [8], and self-disclosure [48].”
+    
+- Chatbots can increase the participation of lurkers
+    
+- How do chatbots fit into unstructured conversation?
+    
+    - How do they relate to social loafing
+- Seems like the deliberations they can address are highly limited, it may be good for an educational setting. 
+
+<img width="579" alt="Screenshot 2023-07-18 at 6 13 43 AM" src="https://github.com/brownhci/live-typing/assets/79809972/180075e6-fe56-4fc8-801a-6040c9d439aa">
+* Logic structure for how their chatbot operated 
+* Tracked several different sources: behavioral data from the chat log or user response, quantitative data from the surveys, and qualitative data from open-ended surveys and analyzed for (1) consensus reaching, (2) opinion expression, (3) discussion quality, and (4) perceived satisfaction (task cohesion, communication effectiveness, communication fairness, communication efficiency)
+
+
+
 ## [June 5 - June 18]
 ### Meeting Notes
 
