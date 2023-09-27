@@ -1,3 +1,43 @@
+## [Sept. 21th - Sept. 28th]
+
+### To Do 
+* Set up IRB discussion and identify main questions 
+* Find a CBT chat and replicate the discussion in the chats 
+* Continue exploration of social networks to discover common use cases of tone indicators 
+
+### Task Updates: 
+
+#### CB Therapy AI Vs Helper 
+[Original Conversation Transcript](https://cheeseburgertherapy.org/public/642307229821091)
+[Replicated Transcript](https://cheeseburgertherapy.org/chat/amytesy?ai)
+
+General rules I followed while recreating the conversation: 
+* Re-used user prompts as much as possible while responding directly to the AI responses, preserving timing and sequences 
+* When some areas of concern were not in direct response to the AI (which was also seen with the human helper), I included that too 
+* Tried to hit on all areas of discussion the user specifically brought up in the AI version 
+
+Observations: 
+* Lacking turn-taking and back and forth, much more solution-oriented > ended every response with a question 
+* Missed a lot of disclosure of details since they lacked back-and-forth 
+* Much less space for the user to jump in and talk (every message gets 2 paragraphs of text) 
+* SO LONG, very clear imbalance of time between helper and thinker
+* Hit points that the helper didn’t (especially re: what are you going to do now)
+* Very structured responses from AI, made it noticeable inhuman 
+* Thoughts, feelings etc insights were a lot longer (not necessarily more complex than human) 
+
+#### Tone indicator insights 
+
+Observations (looked mostly on Reddit rn): 
+* Most common tone indicators I saw were /srs or /s (serious), and /j (joking), /neg and /pos (denoting pos/negative tone) 
+* Primarily used as a means to indicate sarcasm or false statements in joke form (i.e "X is the best character in the series/j")
+* Used heavily in back and forth discussion (also could just be the structure) 
+* Concern about abbreviations 
+* "Just /s and /j. Let's not overcomplicate it, or it'll stop being useful."
+* "Seems like another annoying thing I'd have to learn. I struggle with acronyms don't need another thing to try and decipher. People would change and add their own and expect everyone to just understand it, and somehow, they just do. Rather stick to plain ol' English, thanks."
+* "I think in some cases they can be super useful, like if I was talking to someone I didn't know well yet and they insulted me as a joke, "/j" would take all anxiety from that and I could play along. Obviously "/s" is also useful in many contexts.
+I do think some of them don't really work though? I don't think anybody genuinely trying to threaten someone would think to put "/th", nor with clickbait. I also don't really get how one would use the positive/negative connotation ones."
+
+
 ## [June 18th - June 5]
 
 ### To Do 
