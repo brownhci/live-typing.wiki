@@ -1,3 +1,24 @@
+## [Sept. 28th - Oct. 5th]
+
+### To Do 
+* Figure out IRB things
+* Compare differences in AI/Human transcript
+* Continue exploration of social networks to discover common use cases of tone indicators 
+
+### Task Updates: 
+
+#### IRB Tea Time 
+
+* I chatted with the IRB personnel who would be in charge of CLPS studies and they mentioned that I would need to get my study IRB approved since it would deal with vulnerable populations. Additionally, I would have to use the expedited form (can't do the undergrad one) and would need someone else to be the PI for the application submission. Turnaround time would be 2-3 weeks
+* How feasible would it be/should I just not use neurodivergence as a specific aspect of the study (would prefer to though) 
+* To-do: ask Zainab about this 
+
+
+#### Differences in AI/Human transcript and prompts 
+
+
+
+
 ## [Sept. 21th - Sept. 28th]
 
 ### To Do 
