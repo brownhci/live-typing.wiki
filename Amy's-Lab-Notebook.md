@@ -1,3 +1,40 @@
+## [Oct 5th - Oct. 19th]
+
+### To Do 
+* Set up a meeting with Talie [Done]
+* Set up a meeting with Jeff [on-going]
+* Figure out metrics [on-going]
+* Replicate chat [on-going]
+
+###Task Updates
+
+Questions: 
+* Should this actually be a single-session experiment (so not over time?), as they exist in social media -it is mostly used in short spontaneous interactions. However, it is difficult to tell if people use them internally in messaging. This may also be helpful for gaining more information on TI's relationship to personal closeness, message perception and immediate conversation feedback. 
+* How do you do a qualitative analysis with one main researcher (Not sure what the restrictions on collaboration for thesis)
+* How do you systemically evaluate uses in the wild? 
+
+#### Metrics: 
+
+LIWC
+Use: 
+Transcript analysis for use of first-person vs other pronouns, positive or negative affect terms
+Citation: 
+Boyd, R. L., Ashokkumar, A., Seraj, S., & Pennebaker, J. W. (2022). The development and psychometric properties of LIWC-22. Austin, TX: University of Texas at Austin. https://www.liwc.app/
+Background/Why: 
+Linguistic Inquiry and Word Count program is a widely used tool that contains analysis software and a reference of words associated with different linguistic dimensions, including pronouns, affect terms, cognition terms, and social and communicative processes with high reliability.
+This was used in [Hancock et al., 2007](https://socialmedialab.sites.stanford.edu/sites/g/files/sbiybj22976/files/media/file/hancock-chi-expressing-emotion-in-text.pdf) to evaluate text transcripts for means of emotional express in text. 
+
+Self-Assessment Mankin (Bradley and Lang)
+Use: Collect information on the intended and perceived emotional arousal and valence in text responses
+Citation: Bradley, M. M., & Lang, P. J. (1994). Measuring emotion: The Self-Assessment Manikin and the semantic differential. Journal of Behavior Therapy and Experimental Psychiatry, 25(1), 49–59. [https://doi.org/10.1016/0005-7916(94)90063-9](https://psycnet.apa.org/doi/10.1016/0005-7916(94)90063-9)
+Background/Why: 
+The SAM is a pictorial questionnaire that measures emotional reactions to a stimulus. In particular, since it is designed to be quick any easy -making it good for repeated self-assessments. In particular, it was used in[ Aoki et. al., 2022](https://dl.acm.org/doi/pdf/10.1145/3491102.3501920) to assess the impacts of chat balloon shape on emotional arousal and valence.
+
+**Meeting with Talie on Friday to touch base on metrics of self-disclosure 
+
+####TI design ideas
+
+
 ## [Sept. 28th - Oct. 5th]
 
 ### To Do 
@@ -15,8 +52,6 @@
 
 
 #### Differences in AI/Human transcript and prompts 
-
-
 
 
 ## [Sept. 21th - Sept. 28th]
