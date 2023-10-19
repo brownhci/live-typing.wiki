@@ -33,7 +33,7 @@ The SAM is a pictorial questionnaire that measures emotional reactions to a stim
 **Meeting with Talie on Friday to touch base on metrics of self-disclosure 
 
 ####TI design ideas
-
+[Figma](https://www.figma.com/file/fu6oZHztE6GJffGmz3Qfpe/ToneIndicatorTool?type=design&node-id=0%3A1&mode=design&t=iwHk7nyhe5v0aBa8-1)
 
 ## [Sept. 28th - Oct. 5th]
 
